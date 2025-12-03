@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Álbum - Calculadora</title>
+  <link rel="stylesheet" href="estilos/estilos.css" />
+  <link rel="stylesheet" href="estilos/calculadora.css" />
+</head>
+<body>
+  <header class="encabezado-pais">
+    <div style="display:flex; align-items:center; gap:12px;">
+      <button id="volver" class="btn-volver">← Volver</button>
+      <h1>Calculadora del Álbum</h1>
+    </div>
+  </header>
+
+  <main class="contenedor-estampas">
+
+    <!-- 🔹 Sección 1: Calculadora Básica -->
+    <section class="calculadora-basica">
+      <h2>Calculadora Básica</h2>
+      <div class="calc-container">
+        <input type="text" id="pantalla" readonly placeholder="0" />
+        <div class="botones-calculadora">
+          <button class="btn-calc">7</button>
+          <button class="btn-calc">8</button>
+          <button class="btn-calc">9</button>
+          <button class="btn-calc operador">/</button>
+
+          <button class="btn-calc">4</button>
+          <button class="btn-calc">5</button>
+          <button class="btn-calc">6</button>
+          <button class="btn-calc operador">*</button>
+
+          <button class="btn-calc">1</button>
+          <button class="btn-calc">2</button>
+          <button class="btn-calc">3</button>
+          <button class="btn-calc operador">-</button>
+
+          <button class="btn-calc">0</button>
+          <button class="btn-calc">C</button>
+          <button class="btn-calc">=</button>
+          <button class="btn-calc operador">+</button>
+        </div>
+      </div>
+    </section>
+
+    <hr style="margin:30px 0;"/>
+
+    <!-- 🔹 Sección 2: Calculadora de Progreso Manual -->
+    <section class="calculadora-album">
+      <h2>Calculadora de Progreso del Álbum (Manual)</h2>
+      <div class="calc-album-container">
+        <label for="total">Total de estampas del álbum:</label>
+        <input type="number" id="total" placeholder="Ej: 200" />
+
+        <label for="pegadas">Estampas pegadas:</label>
+        <input type="number" id="pegadas" placeholder="Ej: 45" />
+
+        <button id="calcularProgreso">Calcular</button>
+        <div id="resultadoProgreso" class="resultado-progreso"></div>
+      </div>
+    </section>
+
+    <hr style="margin:30px 0;"/>
+
+    <!-- 🔹 Sección 3: Calculadora Automática del Álbum -->
+    <section class="calculadora-automatica">
+      <h2>Calculadora de Progreso Automática (desde LocalStorage)</h2>
+      <p style="margin-bottom:10px;">Esta herramienta calcula automáticamente tu progreso del álbum con base en las secciones guardadas (Países, Estadios, Leyendas, Extras...)</p>
+      <button id="btnCalcularAutomatico">Calcular Progreso Automático</button>
+      <div id="resultadoAutomatico" class="resultado-progreso"></div>
+      <!-- 🔸 Barra de progreso visual -->
+      <div id="barraProgresoContainer" class="barra-progreso-container">
+        <div id="barraProgreso" class="barra-progreso"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/calculadora.js"></script>
+</body>
+</html>

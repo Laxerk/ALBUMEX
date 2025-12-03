@@ -1,0 +1,54 @@
+{
+  "estadios": [
+    {
+      "numero": 1,
+      "nombre": "Stadium 974",
+      "imagen": "https://i.pinimg.com/1200x/07/98/2c/07982c78b8bf28f2084295ea8e03c2c9.jpg"
+    },
+    {
+      "numero": 2,
+      "nombre": "Ahmad Bin Ali Stadium",
+      "imagen": "https://i.pinimg.com/1200x/eb/02/ea/eb02ea236d48aaacc3d8696e199e49f7.jpg"
+    },
+    {
+      "numero": 3,
+      "nombre": "Khalifa International Stadium",
+      "imagen": "https://i.pinimg.com/736x/50/f2/69/50f26932b8c18093fe4daaade7712564.jpg"
+    },
+    {
+      "numero": 4,
+      "nombre": "Al Bayt Stadium",
+      "imagen": "https://i.pinimg.com/1200x/19/72/9e/19729ed56cc3bf9c9dca162933ab39a0.jpg"
+    },
+    {
+      "numero": 5,
+      "nombre": "Al Bayt Stadium",
+      "imagen": "https://i.pinimg.com/1200x/ab/09/8a/ab098a9063b76432e40887b170a5d355.jpg"
+    },
+    {
+      "numero": 6,
+      "nombre": "Lusail Stadium",
+      "imagen": "https://i.pinimg.com/1200x/2c/36/28/2c36284d40aca464d4b646ab0f1ffadf.jpg"
+    },
+    {
+      "numero": 7,
+      "nombre": "Lusail Stadium",
+      "imagen": "https://i.pinimg.com/736x/8d/16/7d/8d167d9a128445676e97706af18efe33.jpg"
+    },
+    {
+      "numero": 8,
+      "nombre": "Education City Stadium",
+      "imagen": "https://i.pinimg.com/1200x/91/be/c9/91bec9fa27d8ff1ec426260ba475a185.jpg"
+    },
+    {
+      "numero": 9,
+      "nombre": "Al Thumama Stadium",
+      "imagen": "https://i.pinimg.com/1200x/ac/51/26/ac5126c681d239fb8f1893feafe762c4.jpg"
+    },
+    {
+      "numero": 10,
+      "nombre": "Al Janoub Stadium",
+      "imagen": "https://i.pinimg.com/1200x/5c/15/b5/5c15b5b9360f88025a8c321f143fda6d.jpg"
+    }
+  ]
+}

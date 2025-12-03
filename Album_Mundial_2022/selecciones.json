@@ -1,0 +1,59 @@
+{
+  "selecciones": [
+    {
+      "numero": 1,
+      "nombre": "Uruguay 1930",
+      "imagen": "https://i.pinimg.com/1200x/83/44/ee/8344eec17d14fc696a57c362880c1de8.jpg"
+    },
+    {
+      "numero": 2,
+      "nombre": "Italia 1938",
+      "imagen": "https://i.pinimg.com/1200x/0c/54/28/0c542845d02d7b535f9c3c5da3ba5e22.jpg"
+    },
+    {
+      "numero": 3,
+      "nombre": "Brasil 1958",
+      "imagen": "https://i.pinimg.com/1200x/34/87/c6/3487c6d7d5dfd80086faab0ddfb34c71.jpg"
+    },
+    {
+      "numero": 4,
+      "nombre": "Inglaterra 1966",
+      "imagen": "https://i.pinimg.com/1200x/1f/8c/8c/1f8c8c5c3a924ada8719ec7a38c131af.jpg"
+    },
+    {
+      "numero": 5,
+      "nombre": "Brasil 1970",
+      "imagen": "https://i.pinimg.com/1200x/fe/f0/19/fef019ef88b149b4122ff7a9c28cf7a5.jpg"
+    },
+    {
+      "numero": 6,
+      "nombre": "Argentina 1978",
+      "imagen": "https://i.pinimg.com/1200x/80/61/28/806128b1cf02c22c679d3f950bebb5b9.jpg"
+    },
+    {
+      "numero": 7,
+      "nombre": "Italia 1982",
+      "imagen": "https://i.pinimg.com/1200x/36/0f/76/360f768416bc9eb1abbac4b1376fbe68.jpg"
+    },
+    {
+      "numero": 8,
+      "nombre": "Alemania 1990",
+      "imagen": "https://i.pinimg.com/1200x/d9/fa/16/d9fa16a5b167539058d255b63743f9a1.jpg"
+    },
+    {
+      "numero": 9,
+      "nombre": "Francia 1998",
+      "imagen": "https://i.pinimg.com/1200x/1a/c7/f4/1ac7f463731542aa62d74ab17df5234c.jpg"
+    },
+    {
+      "numero": 10,
+      "nombre": "España 2010",
+      "imagen": "https://i.pinimg.com/1200x/ee/ec/67/eeec67bc20d52ef6d2bbc709b608cf2c.jpg"
+    },
+    {
+      "numero": 11,
+      "nombre": "Francia 2018",
+      "imagen": "https://i.pinimg.com/1200x/1a/d9/d9/1ad9d94232c66a37221714a29305394f.jpg"
+    }
+  ]
+}

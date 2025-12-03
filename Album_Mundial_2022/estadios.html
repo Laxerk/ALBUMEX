@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Álbum - Estadios</title>
+  <link rel="stylesheet" href="estilos/estilos.css" />
+</head>
+<body>
+  <header class="encabezado-pais">
+    <div style="display:flex; align-items:center; gap:12px;">
+      <button id="volver" class="btn-volver">← Volver</button>
+      <h1>Estadios del Mundial</h1>
+    </div>
+  </header>
+
+  <main class="contenedor-estampas">
+    <h2>Estampas de Estadios</h2>
+    <h3 id="contadorRepetidasEstadios">Total de repetidas: 0</h3> 
+    <div id="contenedorEstadios" class="grid-estampas">
+      <!-- Las ranuras se generan dinámicamente -->
+    </div>
+
+        <!-- Botones de acciones -->
+    <div class="botones-acciones">
+        <button id="btn-agregar">Agregar estampa</button>
+        <button id="btn-reset">Reset Progreso</button>
+    </div>
+  </main>
+  <script src="js/estadios.js"></script>
+</body>
+</html>

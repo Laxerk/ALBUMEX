@@ -1,0 +1,104 @@
+{
+  "leyendas": [
+    {
+      "numero": 1,
+      "nombre": "Cristiano Ronaldo",
+      "imagen": "https://i.pinimg.com/736x/fb/26/be/fb26bef62b99c43e96246b051e00eb74.jpg"
+    },
+    {
+      "numero": 2,
+      "nombre": "Heung-Min Son",
+      "imagen": "https://i.pinimg.com/736x/78/1a/3a/781a3aed0e00a563f188ceeb4236f894.jpg"
+    },
+    {
+      "numero": 3,
+      "nombre": "Sadio Mané",
+      "imagen": "https://i.pinimg.com/736x/72/16/32/72163214570e98db6f5304a3e417e184.jpg"
+    },
+    {
+      "numero": 4,
+      "nombre": "Christian Eriksen",
+      "imagen": "https://i.pinimg.com/736x/f6/86/27/f686275150514098b22a0389f971c3fc.jpg"
+    },
+    {
+      "numero": 5,
+      "nombre": "Alphonso Davies",
+      "imagen": "https://i.pinimg.com/736x/d3/35/e9/d335e974afb18f92e3b576b4d9571e4b.jpg"
+    },
+    {
+      "numero": 6,
+      "nombre": "Robert Lewandowski",
+      "imagen": "https://i.pinimg.com/736x/dc/7e/c7/dc7ec7a9d35bb87126ffd4c46fc338cd.jpg"
+    },
+    {
+      "numero": 7,
+      "nombre": "Kevin De Bruyne",
+      "imagen": "https://i.pinimg.com/736x/09/68/7a/09687ab2966b4c471ff8f6718ec23c5c.jpg"
+    },
+    {
+      "numero": 8,
+      "nombre": "Kylian Mbappé",
+      "imagen": "https://i.pinimg.com/736x/d6/20/04/d620049cf266dce10ed76a4905380c4f.jpg"
+    },
+    {
+      "numero": 9,
+      "nombre": "Luka Modric",
+      "imagen": "https://i.pinimg.com/736x/78/41/01/784101e7e33676739fc4b6bfc304ae38.jpg"
+    },
+    {
+      "numero": 10,
+      "nombre": "Lionel Messi",
+      "imagen": "https://i.pinimg.com/736x/d3/93/d3/d393d3e86e1cf3dd83f1aa02debdb93b.jpg"
+    },
+    {
+      "numero": 11,
+      "nombre": "Giovanni Reyna",
+      "imagen": "https://i.pinimg.com/736x/1d/75/ed/1d75ed322951eb6113bf6fc42e6d24c7.jpg"
+    },
+    {
+      "numero": 12,
+      "nombre": "Raphael Varane",
+      "imagen": "https://i.pinimg.com/736x/e4/f4/c7/e4f4c7669d04c3309dcdff24de3a9405.jpg"
+    },
+    {
+      "numero": 13,
+      "nombre": "Neymar Jr",
+      "imagen": "https://i.pinimg.com/736x/b8/91/7f/b8917f78d95fa4da418762471c3ac447.jpg"
+    },
+    {
+      "numero": 14,
+      "nombre": "Dusan Vlahovic",
+      "imagen": "https://i.pinimg.com/736x/43/56/b5/4356b531e469bcbe701680cd7cc7dba2.jpg"
+    },
+    {
+      "numero": 15,
+      "nombre": "Jude Bellingham",
+      "imagen": "https://i.pinimg.com/736x/8b/d9/f8/8bd9f8f1d6e046347214f798af4d6d5c.jpg"
+    },
+    {
+      "numero": 16,
+      "nombre": "Ryan Gravenberch",
+      "imagen": "https://i.pinimg.com/736x/34/e2/bf/34e2bf1a660041c4e745df11ef2ff380.jpg"
+    },
+    {
+      "numero": 17,
+      "nombre": "Luis Suárez",
+      "imagen": "https://i.pinimg.com/736x/42/fd/3d/42fd3dcd48101d6460abc2df9792fc63.jpg"
+    },
+    {
+      "numero": 18,
+      "nombre": "Almoez Ali",
+      "imagen": "https://i.pinimg.com/736x/80/1f/ac/801fac311f1e9b5c20161f364d6822ce.jpg"
+    },
+    {
+      "numero": 19,
+      "nombre": "Gavi",
+      "imagen": "https://i.pinimg.com/736x/f1/1c/38/f11c3897373a2b5711f7962aab9e5e7f.jpg"
+    },
+    {
+      "numero": 20,
+      "nombre": "Guillermo Ochoa",
+      "imagen": "https://i.pinimg.com/736x/29/a1/8e/29a18eed35b4ca6ddaf2153882145685.jpg"
+    }
+  ]
+}
